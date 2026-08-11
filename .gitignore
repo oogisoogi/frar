@@ -1,0 +1,9 @@
+__pycache__/
+.venv/
+*.db
+*.db-*
+data/
+.env*
+*.log
+.DS_Store
+models/*.onnx
